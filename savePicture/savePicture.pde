@@ -5,12 +5,12 @@ void setup()
 }
 
 void draw() {
-  background(0, 0, 0, 0);
+  background(255);
   float centerX=width/2;
   float centerY=height/2;
   float radius=100;
   noStroke();
-  fill(255, 0, 0);
+  fill(0, 0, 255);
   ellipse(centerX, centerY, radius, radius);
   save("cicle.png");
 }
